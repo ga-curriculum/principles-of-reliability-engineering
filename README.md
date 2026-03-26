@@ -174,7 +174,14 @@ histogram_quantile(0.95, sum(rate(model_inference_latency_seconds_bucket[5m])) b
 
 **Lab Objective:** Model service reliability using SLIs, SLOs, and error budgets. Learners simulate trade-offs between innovation speed and reliability targets to guide engineering decisions.
 
-*Note: Please refer to the dedicated Lab Guide repository for the complete instructions, calculation spreadsheets, and scenario role-play parameters*. *The lab implements the error budget calculator as a Python notebook backed by pre-generated SLI data; a live Prometheus/Grafana installation is not required to complete the exercises, as those tools are referenced for visual context during the lecture*.
+
+> [!NOTE]
+>
+> [**Error Budget Calculator**](https://git.generalassemb.ly/ai-systems-engineering-reliability/lab-4-error-budget-calculator)
+> 
+> **Note**: Please refer to the dedicated [**Error Budget Calculator**](https://git.generalassemb.ly/ai-systems-engineering-reliability/lab-4-error-budget-calculator) Guide repository for the complete instructions, calculation spreadsheets, and scenario role-play parameters. The lab implements the error budget calculator as a Python notebook backed by pre-generated SLI data; a live Prometheus/Grafana installation is not required to complete the exercises, as those tools are referenced for visual context during the lecture.
+
+
 
 **Tools Required:**
 

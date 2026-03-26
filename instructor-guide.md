@@ -65,8 +65,8 @@ graph LR
 
 ### Common Student Issues & Solutions
 
-| **Issue** | **Solution** |
-|-----------|--------------||
+| **Issue**                      | **Solution**                                                                                                                                                                                                            |
+|--------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Setting an SLO of 100%.        | Remind students that 100% reliability is practically impossible and prohibitively expensive. Force them to calculate the allowable downtime for "Four Nines" (99.99%) vs "Two Nines" (99%).                             |
 | Choosing the wrong SLI.        | Students often pick infrastructure metrics (like CPU usage) instead of user-journey metrics (like prediction latency). Guide them to focus on what the user actually experiences.                                       |
 | AI Hallucinations on SRE Math. | If the AI gives a complex or weird answer for an error budget calculation, teach students to cross-reference. <br>"Ask the AI: *'Are you sure? Can you verify that calculation against standard Google SRE formulas?'*" |
